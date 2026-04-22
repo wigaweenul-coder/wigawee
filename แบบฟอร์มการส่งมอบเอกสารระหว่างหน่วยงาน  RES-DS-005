@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>รวมลิงก์ตรวจสอบ</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f4f6f9;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      margin: 0;
+    }
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 40px auto;
+      max-width: 900px;
+    }
+    .menu a {
+      background: #3498db;
+      color: #fff;
+      text-decoration: none;
+      padding: 20px;
+      margin: 15px;
+      border-radius: 10px;
+      font-size: 18px;
+      transition: 0.3s;
+      flex: 1 1 250px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .menu a img {
+      height: 60px;
+      margin-bottom: 10px;
+    }
+    .menu a:hover {
+      background: #2980b9;
+      transform: scale(1.05);
+    }
+    /* สีพื้นหลังแตกต่างกันในแต่ละปุ่ม */
+    .menu a:nth-child(1) { background: #27ae60; }
+    .menu a:nth-child(1):hover { background: #1e8449; }
+    .menu a:nth-child(2) { background: #e67e22; }
+    .menu a:nth-child(2):hover { background: #ca6f1e; }
+    .menu a:nth-child(3) { background: #8e44ad; }
+    .menu a:nth-child(3):hover { background: #6c3483; }
+  </style>
+</head>
+<body>
+  <h1>รวมลิงก์ตรวจสอบ</h1>
+  <div class="menu">
+    <a href="link1_EN_%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5.html">
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Charoen_Pokphand_Foods_logo.png" alt="CPF Logo">
+      กรอกข้อมูล
+    </a>
+    <a href="link2_WH_%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9E%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B8.html">
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Charoen_Pokphand_Foods_logo.png" alt="CPF Logo">
+      คลังพัสดุ
+    </a>
+    <a href="link3_%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5_%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AA%E0%B8%AD%E0%B8%9A.html">
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Charoen_Pokphand_Foods_logo.png" alt="CPF Logo">
+      บัญชีตรวจสอบ
+    </a>
+  </div>
+</body>
+</html>
